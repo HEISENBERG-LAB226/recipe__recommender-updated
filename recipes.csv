@@ -1,0 +1,151 @@
+recipe,ingredients,allergens
+Lemon Herb Chicken,chicken lemon herbs garlic oil salt,none
+Honey Glazed Carrots,carrots honey butter salt,dairy
+Spicy Beef Stew,beef chili pepper tomato carrots onion garlic,none
+Veggie Fried Rice,rice vegetables soy sauce garlic eggs,eggs soy
+Banana Oat Smoothie,banana oats milk honey,dairy
+Grilled Tilapia,tilapia lemon pepper garlic salt,none
+Cheesy Pasta,pasta cheese milk butter salt,dairy
+Tomato Basil Pasta,pasta tomato basil garlic olive oil,none
+Spinach Omelette,eggs spinach onion salt,eggs
+Fruit Yogurt Bowl,yogurt berries honey nuts,dairy nuts
+Ginger Chicken Soup,chicken ginger garlic onion vegetables,none
+Beef Stir Fry,beef vegetables soy sauce garlic ginger,soy
+Simple French Toast,bread eggs milk sugar butter,eggs dairy
+Basil Chicken,chicken basil garlic oil,none
+Vegetable Soup,vegetables tomato salt herbs,none
+Buttered Corn,corn butter salt pepper,dairy
+Chili Garlic Noodles,noodles chili garlic soy sauce,soy
+Chocolate Milkshake,milk cocoa sugar ice cream,dairy
+Tuna Salad,tuna lettuce tomato onion mayo,eggs
+Avocado Toast,bread avocado lemon pepper,none
+Egg Fried Noodles,noodles eggs vegetables soy sauce,eggs soy
+Spicy Lentil Soup,lentils tomato onion garlic cumin,none
+BBQ Chicken Wings,chicken bbq sauce spices,none
+Creamy Spinach Pasta,pasta spinach cream garlic,dairy
+Mango Smoothie,mango yogurt honey,dairy
+Chicken Biryani,rice chicken spices onion garlic yogurt,dairy
+Vegetable Biryani,rice vegetables spices onion,none
+Masala Chips,potatoes chili tomato spice mix,none
+Egg Salad,eggs mayo mustard salt,eggs
+Garlic Mashed Potatoes,potatoes butter garlic milk,dairy
+Beef Pilau,rice beef spices onion garlic,none
+Chicken Pilau,rice chicken spices onion garlic,none
+Cinnamon Rolls,flour sugar butter milk cinnamon,dairy
+Vegetable Pizza,flour vegetables cheese tomato sauce,dairy
+Chicken Pizza,flour chicken cheese tomato sauce,dairy
+Cheese Sandwich,bread cheese butter,dairy
+Grilled Cheese,bread cheese butter,dairy
+Peanut Stew,peanuts tomato onion garlic,nuts
+Coconut Rice,rice coconut milk salt,none
+Chicken Curry,chicken curry powder tomato garlic onion,none
+Beef Curry,beef curry powder onion tomato garlic,none
+Vegetable Curry,vegetables curry paste coconut milk,none
+Creamy Coconut Chicken,chicken coconut milk garlic onion,none
+Tomato Cucumber Salad,tomatoes cucumbers lemon salt,none
+Garlic Chapati,flour oil garlic salt,none
+Butter Chapati,flour butter salt,dairy
+Ugali & Sukuma,maize flour greens onion tomato,none
+Lentil Stew,lentils carrots onions spices,none
+Pumpkin Soup,pumpkin cream garlic onion,dairy
+Chicken Wrap,chicken tortilla vegetables mayo,eggs
+Veggie Wrap,tortilla vegetables avocado,none
+Beef Burger,beef bun lettuce tomato onion mayo,eggs
+Chicken Burger,chicken bun lettuce tomato sauce,none
+Veggie Burger,vegetables bun lettuce tomato,none
+Cheese Omelette,eggs cheese salt pepper,eggs dairy
+Mushroom Omelette,eggs mushrooms onion,eggs
+Carrot Smoothie,carrot milk ginger honey,dairy
+Pineapple Smoothie,pineapple yogurt honey,dairy
+Chocolate Chip Cookies,flour sugar butter eggs chocolate,eggs dairy
+Oat Cookies,oats flour sugar butter,dairy
+Chicken Kebabs,chicken spices onion garlic,none
+Beef Kebabs,beef spices onion garlic,none
+Veggie Kebabs,vegetables spices,none
+Garlic Rice,rice garlic butter,dairy
+Chicken Pasta,chicken pasta tomato garlic onion,none
+Tuna Pasta,tuna pasta tomato garlic,none
+Spaghetti Bolognese,pasta beef tomato onion garlic,none
+Carbonara,pasta eggs cheese butter,eggs dairy
+Pesto Pasta,pasta basil garlic oil cheese,dairy
+Chicken Caesar Salad,chicken lettuce croutons parmesan dressing,dairy eggs
+Garden Salad,vegetables lemon oil salt,none
+Fruit Salad,mixed fruit honey lemon,none
+Chicken Shawarma,chicken spices yogurt garlic,dairy
+Beef Shawarma,beef spices garlic onion,none
+Vegetable Shawarma,vegetables spices,none
+Chicken Nuggets,chicken flour eggs spices,eggs
+Fish Fingers,fish flour eggs spices,eggs
+Onion Rings,onions flour eggs spices,eggs
+Vegetable Spring Rolls,vegetables flour wrappers,none
+Chicken Spring Rolls,chicken vegetables wrappers,none
+Vegetable Samosa,potatoes peas spices flour,none
+Beef Samosa,beef spices flour onion,none
+Chicken Samosa,chicken spices flour onion,none
+Apple Pie,apples flour sugar butter,dairy
+Banana Bread,banana flour sugar eggs butter,eggs dairy
+Carrot Cake,carrots flour sugar eggs butter,eggs dairy
+Vanilla Cake,flour sugar eggs butter vanilla,eggs dairy
+Chocolate Cake,flour sugar cocoa eggs butter,eggs dairy
+Chicken Stir Fry,chicken vegetables soy sauce,soy
+Egg Curry,eggs tomato onion spice mix,eggs
+Fish Curry,fish curry paste coconut milk,none
+Coconut Chicken Soup,chicken coconut ginger garlic,none
+Vegetable Lasagna,pasta vegetables cheese sauce,dairy
+Chicken Lasagna,pasta chicken cheese sauce,dairy
+Beef Lasagna,pasta beef cheese sauce,dairy
+Garlic Potato Wedges,potatoes garlic oil,none
+Chicken Tacos,chicken tortillas lettuce tomato,none
+Beef Tacos,beef tortillas lettuce tomato,none
+Veggie Tacos,vegetables tortillas,none
+Chicken Quesadilla,chicken cheese tortillas,dairy
+Cheese Quesadilla,cheese tortillas,dairy
+Veggie Quesadilla,vegetables cheese tortillas,dairy
+Chicken Noodle Soup,chicken noodles vegetables,none
+Beef Noodle Soup,beef noodles vegetables,none
+Vegetable Noodle Soup,vegetables noodles,none
+Chicken Rice Bowl,chicken rice vegetables,none
+Beef Rice Bowl,beef rice vegetables,none
+Veggie Rice Bowl,vegetables rice,none
+Spicy Chicken Sandwich,chicken chili spices bun,none
+Tuna Sandwich,tuna mayo bread lettuce,eggs
+Egg Sandwich,eggs mayo bread,eggs
+Avocado Chicken Salad,chicken avocado lemon herbs,none
+Spicy Bean Stew,beans tomato chili garlic,none
+White Bean Soup,beans vegetables garlic,none
+Black Bean Soup,black beans onion garlic chili,none
+Lentil Dal,lentils turmeric garlic onion,none
+Chicken Dal,chicken lentils spices,none
+Egg Fried Rice,eggs rice vegetables,eggs
+Chicken Fried Rice,chicken rice vegetables soy sauce,soy
+Beef Fried Rice,beef rice vegetables soy sauce,soy
+Veggie Pasta Salad,pasta vegetables vinaigrette,none
+Chicken Pasta Salad,chicken pasta vegetables,none
+Tuna Pasta Salad,tuna pasta mayo vegetables,eggs
+Garlic Chicken Wings,chicken garlic spices,none
+Peri Peri Chicken,chicken chili lemon spices,none
+Peri Peri Potatoes,potatoes chili oil,none
+Chicken Skewers,chicken spices onion,none
+Beef Skewers,beef spices onion,none
+Vegetable Skewers,vegetables spices,none
+Chicken Meatballs,chicken flour spices eggs,eggs
+Beef Meatballs,beef flour spices eggs,eggs
+Veggie Meatballs,vegetables flour spices,none
+Chicken Soup,chicken vegetables garlic,none
+Creamy Mushroom Soup,mushrooms cream garlic onion,dairy
+Spicy Tomato Soup,tomato chili garlic onion,none
+Garlic Fish,fish garlic lemon pepper,none
+Coconut Fish,fish coconut milk spices,none
+Chicken Coconut Stew,chicken coconut onions garlic,none
+Vegetable Coconut Stew,vegetables coconut garlic,none
+Spicy Eggplant Stir Fry,eggplant chili garlic soy sauce,soy
+Spicy Scrambled Eggs,eggs milk,eggs dairy
+Nutty Protein Shake,milk nuts,dairy nuts
+Milk Pancakes,flour eggs,eggs dairy
+Cayenne Chicken,chicken,none
+Vegetable Omelette,eggs tomato,eggs
+Peanut Butter Cookies,flour peanut eggs,eggs dairy
+Garlic Butter Chicken,chicken,dairy
+Almond Energy Bars,almonds,nuts
+Creamy Potato Soup,potatoes cream,dairy
+Chili Pepper Stir Fry,vegetables soy,soy
